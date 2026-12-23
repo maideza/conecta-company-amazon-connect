@@ -1,0 +1,869 @@
+{
+  "Version": "2019-10-30",
+  "StartAction": "Activar registros para identificarlo en el lienzo",
+  "Metadata": {
+    "entryPointPosition": {
+      "x": -176.8,
+      "y": 47.2
+    },
+    "ActionMetadata": {
+      "f67cf504-a4c5-43cc-809d-b7afdffac579": {
+        "position": {
+          "x": 190.4,
+          "y": -68
+        },
+        "children": [
+          "8225037d-1c85-47ff-aaad-dafff0f9c824"
+        ],
+        "parameters": {
+          "TextToSpeechVoice": {
+            "languageCode": "$.Attributes.idioma"
+          },
+          "TextToSpeechEngine": {
+            "voiceProvider": "connect:agentic"
+          }
+        },
+        "overrideConsoleVoice": true,
+        "fragments": {
+          "SetContactData": "8225037d-1c85-47ff-aaad-dafff0f9c824"
+        },
+        "overrideLanguageAttribute": true
+      },
+      "8225037d-1c85-47ff-aaad-dafff0f9c824": {
+        "position": {
+          "x": 190.4,
+          "y": -68
+        },
+        "parameters": {
+          "LanguageCode": {
+            "useDynamic": true
+          }
+        },
+        "dynamicParams": [
+          "languageCode"
+        ]
+      },
+      "Activar registros para identificarlo en el lienzo": {
+        "position": {
+          "x": -60,
+          "y": -60.8
+        },
+        "isFriendlyName": true
+      },
+      "5116d30c-c6f7-4762-b62e-8e9f6912b5f0": {
+        "position": {
+          "x": -96,
+          "y": 161.6
+        },
+        "dynamicParams": []
+      },
+      "Bienvenida": {
+        "position": {
+          "x": 388,
+          "y": 183.2
+        },
+        "isFriendlyName": true
+      },
+      "Sin agentes": {
+        "position": {
+          "x": 1504.8,
+          "y": 134.4
+        },
+        "isFriendlyName": true
+      },
+      "46de2bd4-cc4e-49e2-9635-8d6628775ebb": {
+        "position": {
+          "x": 1487.2,
+          "y": -84
+        }
+      },
+      "404d9031-b3e7-432f-8464-e149b455aa1c": {
+        "position": {
+          "x": 450.4,
+          "y": -52
+        },
+        "parameters": {
+          "QueueId": {
+            "displayName": "BasicQueue"
+          }
+        },
+        "queue": {
+          "text": "BasicQueue"
+        }
+      },
+      "Mensaje soporte": {
+        "position": {
+          "x": 1242.4,
+          "y": -134.4
+        },
+        "isFriendlyName": true
+      },
+      "c5733135-305d-4d71-883d-b8aed0148af4": {
+        "position": {
+          "x": 1463.2,
+          "y": 400
+        }
+      },
+      "No entendí cursos": {
+        "position": {
+          "x": 1694.4,
+          "y": 398.4
+        },
+        "isFriendlyName": true
+      },
+      "No entendí": {
+        "position": {
+          "x": 379.2,
+          "y": 566.4
+        },
+        "isFriendlyName": true
+      },
+      "9f33d0fc-cc32-46fe-bf8d-44c4e9fb300f": {
+        "position": {
+          "x": 156.8,
+          "y": 564
+        }
+      },
+      "8deb35a5-21e7-4755-9c02-26b61429b615": {
+        "position": {
+          "x": 157.6,
+          "y": 296.8
+        }
+      },
+      "Submenú Cursos": {
+        "position": {
+          "x": 936.8,
+          "y": 240.8
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "LexV2Bot": {
+            "AliasArn": {
+              "displayName": "Produccion",
+              "useLexBotDropdown": true,
+              "lexV2BotName": "ConectaCompanyBot"
+            }
+          },
+          "LexTimeoutSeconds": {
+            "Text": {
+              "unit": 60
+            }
+          }
+        },
+        "useLexBotDropdown": true,
+        "lexV2BotName": "ConectaCompanyBot",
+        "lexV2BotAliasName": "Produccion",
+        "conditionMetadata": [
+          {
+            "id": "bd996d0b-bc8c-4dde-97f0-129aa8eb25c2",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "DuracionContenido"
+          },
+          {
+            "id": "2914f1fa-0a9d-4a78-9ce7-303fab38a285",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "CertificadosFinalizacion"
+          }
+        ]
+      },
+      "ceed2d85-1e57-463a-913a-ca753f9343af": {
+        "position": {
+          "x": 663.2,
+          "y": -48.8
+        },
+        "parameters": {
+          "LexV2Bot": {
+            "AliasArn": {
+              "displayName": "Produccion",
+              "useLexBotDropdown": true,
+              "lexV2BotName": "ConectaCompanyBot"
+            }
+          },
+          "LexTimeoutSeconds": {
+            "Text": {
+              "unit": 60
+            }
+          }
+        },
+        "useLexBotDropdown": true,
+        "lexV2BotName": "ConectaCompanyBot",
+        "lexV2BotAliasName": "Produccion",
+        "conditionMetadata": [
+          {
+            "id": "0a623dec-707c-407d-8642-c115e90a9e3a",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "Inscripciones"
+          },
+          {
+            "id": "0da99d00-8bfa-4ff4-8bfb-dd6582ecbee7",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "CursosCapacitaciones"
+          },
+          {
+            "id": "7aa79221-c451-40b5-86a5-0a8f87a4294b",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "SoporteTecnico"
+          },
+          {
+            "id": "90248dfe-b8ed-4ab3-add4-361f5eead63d",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "InformacionFinanciera"
+          },
+          {
+            "id": "35c0ab9a-1ed6-4b2d-b755-37eac2261525",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "EquipoComercial"
+          },
+          {
+            "id": "91ed8f65-7b97-483a-8662-7e89a3a1b3fc",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "HablarConAgente"
+          }
+        ]
+      },
+      "Sin respuesta": {
+        "position": {
+          "x": 668.8,
+          "y": 563.2
+        },
+        "isFriendlyName": true
+      },
+      "No entendí inscripciones": {
+        "position": {
+          "x": 1205.6,
+          "y": 558.4
+        },
+        "isFriendlyName": true
+      },
+      "Mensaje agente": {
+        "position": {
+          "x": 1244.8,
+          "y": 57.6
+        },
+        "isFriendlyName": true
+      },
+      "Submenú Inscripciones": {
+        "position": {
+          "x": 925.6,
+          "y": -120
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "LexV2Bot": {
+            "AliasArn": {
+              "displayName": "Produccion",
+              "useLexBotDropdown": true,
+              "lexV2BotName": "ConectaCompanyBot"
+            }
+          },
+          "LexTimeoutSeconds": {
+            "Text": {
+              "unit": 60
+            }
+          }
+        },
+        "useLexBotDropdown": true,
+        "lexV2BotName": "ConectaCompanyBot",
+        "lexV2BotAliasName": "Produccion",
+        "conditionMetadata": [
+          {
+            "id": "80ac27ff-b6a5-40ea-87f0-1efc2b444848",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "CursosDisponibles"
+          },
+          {
+            "id": "5be4cd43-3667-444f-a5a4-000697313619",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "ProcesoInscripcion"
+          }
+        ]
+      },
+      "ecab7508-aa35-4d55-ae58-45612a46d934": {
+        "position": {
+          "x": 984.8,
+          "y": 560.8
+        }
+      }
+    },
+    "Annotations": [],
+    "name": "ConectaCompany-Chat-Lex",
+    "description": "",
+    "type": "contactFlow",
+    "status": "PUBLISHED",
+    "hash": {}
+  },
+  "Actions": [
+    {
+      "Parameters": {
+        "TextToSpeechVoice": "KATIE",
+        "TextToSpeechEngine": "connect:agentic"
+      },
+      "Identifier": "f67cf504-a4c5-43cc-809d-b7afdffac579",
+      "Type": "UpdateContactTextToSpeechVoice",
+      "Transitions": {
+        "NextAction": "8225037d-1c85-47ff-aaad-dafff0f9c824",
+        "Errors": [
+          {
+            "NextAction": "8deb35a5-21e7-4755-9c02-26b61429b615",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LanguageCode": "$.Attributes.idioma"
+      },
+      "Identifier": "8225037d-1c85-47ff-aaad-dafff0f9c824",
+      "Type": "UpdateContactData",
+      "Transitions": {
+        "NextAction": "Bienvenida",
+        "Errors": [
+          {
+            "NextAction": "8deb35a5-21e7-4755-9c02-26b61429b615",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "FlowLoggingBehavior": "Enabled"
+      },
+      "Identifier": "Activar registros para identificarlo en el lienzo",
+      "Type": "UpdateFlowLoggingBehavior",
+      "Transitions": {
+        "NextAction": "5116d30c-c6f7-4762-b62e-8e9f6912b5f0"
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "idioma": "es-419"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "5116d30c-c6f7-4762-b62e-8e9f6912b5f0",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "f67cf504-a4c5-43cc-809d-b7afdffac579",
+        "Errors": [
+          {
+            "NextAction": "8deb35a5-21e7-4755-9c02-26b61429b615",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "¡Bienvenido a Conecta Company! Cuéntanos cómo podemos ayudarte."
+      },
+      "Identifier": "Bienvenida",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "404d9031-b3e7-432f-8464-e149b455aa1c",
+        "Errors": [
+          {
+            "NextAction": "8deb35a5-21e7-4755-9c02-26b61429b615",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "En este momento no hay agentes disponibles. Inténtalo más tarde"
+      },
+      "Identifier": "Sin agentes",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "8deb35a5-21e7-4755-9c02-26b61429b615",
+        "Errors": [
+          {
+            "NextAction": "8deb35a5-21e7-4755-9c02-26b61429b615",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "46de2bd4-cc4e-49e2-9635-8d6628775ebb",
+      "Type": "TransferContactToQueue",
+      "Transitions": {
+        "NextAction": "Sin agentes",
+        "Errors": [
+          {
+            "NextAction": "Sin agentes",
+            "ErrorType": "QueueAtCapacity"
+          },
+          {
+            "NextAction": "Sin agentes",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "QueueId": "arn:aws:connect:us-east-1:488031558248:instance/05e7ce84-3c30-4f5b-a75a-641b943f3081/queue/6e86da15-a170-4f31-a749-08cab4851d91"
+      },
+      "Identifier": "404d9031-b3e7-432f-8464-e149b455aa1c",
+      "Type": "UpdateContactTargetQueue",
+      "Transitions": {
+        "NextAction": "ceed2d85-1e57-463a-913a-ca753f9343af",
+        "Errors": [
+          {
+            "NextAction": "8deb35a5-21e7-4755-9c02-26b61429b615",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Espera mientras te transferimos al equipo"
+      },
+      "Identifier": "Mensaje soporte",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "46de2bd4-cc4e-49e2-9635-8d6628775ebb",
+        "Errors": [
+          {
+            "NextAction": "8deb35a5-21e7-4755-9c02-26b61429b615",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LoopCount": "2"
+      },
+      "Identifier": "c5733135-305d-4d71-883d-b8aed0148af4",
+      "Type": "Loop",
+      "Transitions": {
+        "NextAction": "Mensaje agente",
+        "Conditions": [
+          {
+            "NextAction": "No entendí cursos",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "ContinueLooping"
+              ]
+            }
+          },
+          {
+            "NextAction": "Mensaje agente",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "DoneLooping"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Mensaje agente",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "No entendí tu respuesta. ¿Quieres saber sobre la duración y el contenido, o sobre certificados y finalización?"
+      },
+      "Identifier": "No entendí cursos",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "Submenú Cursos",
+        "Errors": [
+          {
+            "NextAction": "Mensaje agente",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "\"No entendí tu solicitud. ¿Puedes decirlo de otra manera?\""
+      },
+      "Identifier": "No entendí",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "ceed2d85-1e57-463a-913a-ca753f9343af",
+        "Errors": [
+          {
+            "NextAction": "Mensaje agente",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LoopCount": "2"
+      },
+      "Identifier": "9f33d0fc-cc32-46fe-bf8d-44c4e9fb300f",
+      "Type": "Loop",
+      "Transitions": {
+        "NextAction": "Mensaje agente",
+        "Conditions": [
+          {
+            "NextAction": "No entendí",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "ContinueLooping"
+              ]
+            }
+          },
+          {
+            "NextAction": "Mensaje agente",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "DoneLooping"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Mensaje agente",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "8deb35a5-21e7-4755-9c02-26b61429b615",
+      "Type": "DisconnectParticipant",
+      "Transitions": {}
+    },
+    {
+      "Parameters": {
+        "Text": "\"¿Quieres saber la duración y el contenido, o sobre certificados y finalización?\"",
+        "LexV2Bot": {
+          "AliasArn": "arn:aws:lex:us-east-1:488031558248:bot-alias/XUHGOQ4BBZ/38TEJBWJKS"
+        },
+        "LexTimeoutSeconds": {
+          "Text": "60"
+        }
+      },
+      "Identifier": "Submenú Cursos",
+      "Type": "ConnectParticipantWithLexBot",
+      "Transitions": {
+        "NextAction": "Mensaje agente",
+        "Conditions": [
+          {
+            "NextAction": "Mensaje agente",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "DuracionContenido"
+              ]
+            }
+          },
+          {
+            "NextAction": "Mensaje agente",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "CertificadosFinalizacion"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Sin respuesta",
+            "ErrorType": "InputTimeLimitExceeded"
+          },
+          {
+            "NextAction": "c5733135-305d-4d71-883d-b8aed0148af4",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "Mensaje agente",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Text": "Puedes escribirme, por ejemplo: inscripciones, cursos y capacitaciones, soporte técnico, información financiera, equipo comercial o hablar con un agente.",
+        "LexV2Bot": {
+          "AliasArn": "arn:aws:lex:us-east-1:488031558248:bot-alias/XUHGOQ4BBZ/38TEJBWJKS"
+        },
+        "LexTimeoutSeconds": {
+          "Text": "60"
+        }
+      },
+      "Identifier": "ceed2d85-1e57-463a-913a-ca753f9343af",
+      "Type": "ConnectParticipantWithLexBot",
+      "Transitions": {
+        "NextAction": "Mensaje agente",
+        "Conditions": [
+          {
+            "NextAction": "Submenú Inscripciones",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "Inscripciones"
+              ]
+            }
+          },
+          {
+            "NextAction": "Submenú Cursos",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "CursosCapacitaciones"
+              ]
+            }
+          },
+          {
+            "NextAction": "Mensaje soporte",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "SoporteTecnico"
+              ]
+            }
+          },
+          {
+            "NextAction": "Mensaje agente",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "InformacionFinanciera"
+              ]
+            }
+          },
+          {
+            "NextAction": "Mensaje agente",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "EquipoComercial"
+              ]
+            }
+          },
+          {
+            "NextAction": "Mensaje agente",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "HablarConAgente"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Sin respuesta",
+            "ErrorType": "InputTimeLimitExceeded"
+          },
+          {
+            "NextAction": "9f33d0fc-cc32-46fe-bf8d-44c4e9fb300f",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "Mensaje agente",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "No recibimos tu respuesta. Puedes escribirnos de nuevo cuando quieras."
+      },
+      "Identifier": "Sin respuesta",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "8deb35a5-21e7-4755-9c02-26b61429b615",
+        "Errors": [
+          {
+            "NextAction": "8deb35a5-21e7-4755-9c02-26b61429b615",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "No entendí tu respuesta. ¿Te interesan los cursos disponibles o el proceso de inscripción?\n"
+      },
+      "Identifier": "No entendí inscripciones",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "Submenú Inscripciones",
+        "Errors": [
+          {
+            "NextAction": "Mensaje agente",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Te comunicaremos con un agente"
+      },
+      "Identifier": "Mensaje agente",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "46de2bd4-cc4e-49e2-9635-8d6628775ebb",
+        "Errors": [
+          {
+            "NextAction": "8deb35a5-21e7-4755-9c02-26b61429b615",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Text": "¿Quieres conocer los cursos disponibles o el proceso de inscripción?",
+        "LexV2Bot": {
+          "AliasArn": "arn:aws:lex:us-east-1:488031558248:bot-alias/XUHGOQ4BBZ/38TEJBWJKS"
+        },
+        "LexTimeoutSeconds": {
+          "Text": "60"
+        }
+      },
+      "Identifier": "Submenú Inscripciones",
+      "Type": "ConnectParticipantWithLexBot",
+      "Transitions": {
+        "NextAction": "Mensaje agente",
+        "Conditions": [
+          {
+            "NextAction": "Mensaje agente",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "CursosDisponibles"
+              ]
+            }
+          },
+          {
+            "NextAction": "Mensaje agente",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "ProcesoInscripcion"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Sin respuesta",
+            "ErrorType": "InputTimeLimitExceeded"
+          },
+          {
+            "NextAction": "ecab7508-aa35-4d55-ae58-45612a46d934",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "Mensaje agente",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LoopCount": "2"
+      },
+      "Identifier": "ecab7508-aa35-4d55-ae58-45612a46d934",
+      "Type": "Loop",
+      "Transitions": {
+        "NextAction": "Mensaje agente",
+        "Conditions": [
+          {
+            "NextAction": "No entendí inscripciones",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "ContinueLooping"
+              ]
+            }
+          },
+          {
+            "NextAction": "Mensaje agente",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "DoneLooping"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Mensaje agente",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    }
+  ]
+}
